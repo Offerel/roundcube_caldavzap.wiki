@@ -1,3 +1,6 @@
+### v1.1.3
+  - Fix for button sometimes disabled in taskbar
+
 ### v1.1.2
   - Unnecessary and unused reference to client.js removed 
   
