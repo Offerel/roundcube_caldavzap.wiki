@@ -1,5 +1,18 @@
 A plugin for Roundcube to include CalDAVZap in to the main GUI. CalDAVZap is included in the plugin folder since version 1.02 of this plugin. The latest version of CalDAVZap I could found is 0.13.2rc1 from https://www.inf-it.com/mlmmj/davclients/2015-11/0000004.html. All credits goes to inf-it.com, the developers of CalDAVZap.
 
+# Issues
+For issue reporting, please use the issue tracker at [Codeberg.org](https://codeberg.org/Offerel/roundcube_caldavzap/issues). I have disabled the issue tracker on GitHub.com
+
+## How to report bugs
+If the plugin does not work as expected, the error should be reported here as a issue. I will then try to fix the problem. However, I need your help to find the cause of the problem. Important are especially the different log files.
+
+- Mainly I need the output of the browser's **webconsole**.  In most browsers under Windows, you can access it by pressing the <kbd>F12</kbd> key, please tell me all listed errors and warnings.
+- The output of the **Roundcube error log** file is also useful. Please attach this to the issue. Remove any confidential text
+- Sometimes the issue depends more at the server configuration. Helpful in these cases are the two logfiles of the webserver: **error.log** and **access.log**
+- There is also a separate PHP Logfile. Please attach this file also to the issue
+
+Please also note that I can only give very limited tips and advice on server configuration.
+
 # FAQ
 ## Which CalDAV servers are supported?
 Basically, any server that offers authentication via http Basic Auth should work. The connection to SabreDAV 3.2. x was tested on a local server.
