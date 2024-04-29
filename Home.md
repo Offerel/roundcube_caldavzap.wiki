@@ -1,5 +1,11 @@
 A plugin for Roundcube to include CalDAVZap in to the main GUI. CalDAVZap is included in the plugin folder since version 1.02 of this plugin. The latest version of CalDAVZap I could found is 0.13.2rc1 from https://www.inf-it.com/mlmmj/davclients/2015-11/0000004.html. All credits goes to inf-it.com, the developers of CalDAVZap.
 
+# Installation
+* Extract the downloaded archive into Roundcube’s plugin directory `<roundcube>/plugins/` and rename it to `caldavzap`.
+* copy config.inc.php.dist to `config.inc.php`
+* change `$config['caldav_server']` and `$config['caldav_path']` to your CalDAV Servers values. Be aware, that CalDAVZap is only successfully tested without a crossdomain setup. This meas, that `$config['caldav_server']` should point to the same domain, as where your Roundcube is installed to. If the CalDAV server runs on a other domain, you can workaround this by using a reverse proxy. 
+* Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('primitivenotes');`
+
 # Issues
 For issue reporting, please use the issue tracker at [Codeberg.org](https://codeberg.org/Offerel/roundcube_caldavzap/issues). I have disabled the issue tracker on GitHub.com
 
